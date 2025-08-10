@@ -1,7 +1,6 @@
 # Employee Management System
 
-This project helps in employee data management. It is a full-stack web application built with **Java (Spring Boot)** for the backend and **React** for the frontend.  
-This project follows a modular architecture with separate backend and frontend directories.
+This project helps in employee data management. It is a full-stack web application built with **Java (Spring Boot)** for the backend and **React** for the frontend. This project follows a modular architecture with separate backend and frontend directories.
 
 ---
 
@@ -81,18 +80,25 @@ Frontend runs at: **http://localhost:3000**
 
 ---
 
-## 🔗 API Endpoints (Sample)
+# 🔗 API Endpoints (Sample)
 
-| Method | Endpoint               | Description                 | Sample Request Body |
-|--------|------------------------|-----------------------------|---------------------|
-| GET    | `/api/employees`       | Get all employees           | -                   |
-| GET    | `/api/employees/1`     | Get employee with ID 1       | -                   |
-| POST   | `/api/employees`       | Create a new employee        | ```json
-{ "firstName":"Tom", "lastName":"Cruise", "email":"tom@gmail.com" }
-``` |
-| PUT    | `/api/employees/1`     | Update employee with ID 1    | ```json
-{ "firstName":"Thomas", "lastName":"Edison", "email":"thomas@gmail.com" }
-``` |
-| DELETE | `/api/employees/1`     | Delete employee with ID 1    | -                   |
+| Method | Endpoint           | Description               |
+|--------|--------------------|---------------------------|
+| GET    | `/api/employees`   | Get all employees         |
+| GET    | `/api/employees/1` | Get employee with ID 1    |
+| POST   | `/api/employees`   | Create a new employee     |
+| PUT    | `/api/employees/1` | Update employee with ID 1 |
+| DELETE | `/api/employees/1` | Delete employee with ID 1 |
+
+```bash
+Sample Request Body for PUT and POST methods
+```
+```json
+{
+    "firstName":"Thomas",
+    "lastName":"Edison",
+    "email":"thomas@gmail.com"
+}
+```
 
 ---
